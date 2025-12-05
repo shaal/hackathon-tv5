@@ -1,0 +1,25 @@
+{
+  "projectName": "hackathon-tv5",
+  "tools": {
+    "claudeCode": false,
+    "geminiCli": false,
+    "claudeFlow": false,
+    "agenticFlow": false,
+    "flowNexus": false,
+    "adk": false,
+    "googleCloudCli": false,
+    "vertexAi": false,
+    "ruvector": false,
+    "agentDb": false,
+    "agenticSynth": false,
+    "strangeLoops": false,
+    "sparc": false,
+    "lionpride": false,
+    "agenticFramework": false,
+    "openaiAgents": false
+  },
+  "mcpEnabled": true,
+  "discordLinked": false,
+  "initialized": true,
+  "createdAt": "2025-12-05T17:17:05.427Z"
+}
